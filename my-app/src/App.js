@@ -19,18 +19,18 @@ function App() {
   const [mostrarLista, setMostrarLista] = useState(true);
 
 
-  const alternarVisibilidad = () => {
+  const cambiarEstado = () => {
     setMostrarLista(!mostrarLista);
   };
 
 
   const habilidades = ["React", "JavaScript", "HTML"];
   return (
-    <div style={{ padding: "20px", fontFamily: "Arial" }}>
+    <div>
       <Titulo />
       <TarjetaDePerfil usuario={usuario} />
 
-      <button onClick={alternarVisibilidad}>
+      <button onClick={cambiarEstado}>
         {mostrarLista ? "Ocultar habilidades" : "Mostrar habilidades"}
       </button>
 

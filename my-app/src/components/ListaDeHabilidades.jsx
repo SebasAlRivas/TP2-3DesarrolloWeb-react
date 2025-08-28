@@ -1,7 +1,7 @@
 export default 
     function ListaDeHabilidades({ habilidades }) {
         return (
-            <div style={{ marginTop: "15px" }}>
+            <div >
             {habilidades.length > 0 ? (
                 <ul>
                 {habilidades.map((habilidad, index) => (
